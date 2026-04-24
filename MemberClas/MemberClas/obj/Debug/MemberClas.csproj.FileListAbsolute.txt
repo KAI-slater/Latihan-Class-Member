@@ -1,0 +1,9 @@
+D:\MemberClas\MemberClas\bin\Debug\MemberClas.exe.config
+D:\MemberClas\MemberClas\bin\Debug\MemberClas.exe
+D:\MemberClas\MemberClas\bin\Debug\MemberClas.pdb
+D:\MemberClas\MemberClas\obj\Debug\MemberClas.csproj.AssemblyReference.cache
+D:\MemberClas\MemberClas\obj\Debug\MemberClas.Properties.Resources.resources
+D:\MemberClas\MemberClas\obj\Debug\MemberClas.csproj.GenerateResource.cache
+D:\MemberClas\MemberClas\obj\Debug\MemberClas.csproj.CoreCompileInputs.cache
+D:\MemberClas\MemberClas\obj\Debug\MemberClas.exe
+D:\MemberClas\MemberClas\obj\Debug\MemberClas.pdb
